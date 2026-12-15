@@ -9,12 +9,12 @@ env:
 jobs:
   print_variable:
     runs-on: ubuntu-latest
-    env: dev
+    environment: dev
 
     steps:
       - name: Print variable
         run: |
-          echo "ORG_MESSAGE: ${{ vars:ORG_MESSAGE }}"  
-          echo "REPO_MESSAGE: ${{ vars:REPO_MESSAGE }}"
-          echo "ENV_MESSAGE: ${{ vars:ENV_MESSAGE }}" 
-          echo "WORKFLOW_MESSAGE: $WORKFLOW_MESSAGE "
+          echo "ORG_MESSAGE: ${{ vars.ORG_MESSAGE }}"
+           echo "REPO_MESSAGE: ${{ vars.REPO_MESSAGE }}"
+           echo "ENV_MESSAGE: ${{ vars.ENV_MESSAGE }}" 
+           echo "WORKFLOW_MESSAGE: $WORKFLOW_MESSAGE "
