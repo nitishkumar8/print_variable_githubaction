@@ -1,0 +1,20 @@
+name: Print variable
+
+on:
+  workflow_dispatch:
+
+env:
+  WORKFLOW_MESSAGE: Hello from the workflow yaml level
+
+jobs:
+  print_variable:
+    runs-on: ubuntu-latest
+    environment: dev
+
+    steps:
+      - name: Print variable
+        run: |
+          echo "ORG_MESSAGE: ${{ vars.ORG_MESSAGE }}"
+           echo "REPO_MESSAGE: ${{ vars.REPO_MESSAGE }}"
+           echo "ENV_MESSAGE: ${{ vars.ENV_MESSAGE }}" 
+           echo "WORKFLOW_MESSAGE: $WORKFLOW_MESSAGE "
